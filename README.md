@@ -25,19 +25,11 @@
 
 ## 安装
 
-把仓库克隆到 agent 的 skills 目录：
+把仓库链接发给你的 AI agent，直接说：
 
-```bash
-# 跨 runtime 通用（Cindy / Claude Code / Codex / Copilot 等）
-git clone https://github.com/GG-BOYcai/travel-memento-studio.git ~/.agents/skills/travel-memento-studio
+> 帮我安装这个技能：https://github.com/GG-BOYcai/travel-memento-studio
 
-# 或 Claude Code 个人 skills 目录
-git clone https://github.com/GG-BOYcai/travel-memento-studio.git ~/.claude/skills/travel-memento-studio
-```
-
-Windows 也可以直接把整个目录放到 `C:\Users\<你>\.agents\skills\travel-memento-studio`。
-
-> 目录名保持 `travel-memento-studio`，与 `SKILL.md` 的 `name` 一致。
+agent 会自动把仓库克隆到 skills 目录（如 `~/.agents/skills/travel-memento-studio` 或 `~/.claude/skills/travel-memento-studio`），目录名保持 `travel-memento-studio`，与 `SKILL.md` 的 `name` 一致。装好后重新开启对话，就能用下面的方式召唤它。
 
 ## 怎么用
 
