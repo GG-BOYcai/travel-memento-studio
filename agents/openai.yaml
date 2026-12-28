@@ -1,0 +1,6 @@
+interface:
+  display_name: "旅行纪念品设计"
+  short_description: "用照片、地点或生活场景，按需生成票根、纪念册页或冰箱贴设计，可切换风格"
+  default_prompt: "Use $travel-memento-studio 把这张照片做成票根、纪念册页或冰箱贴设计；先问我加不加入城市特色、要生成哪几件。"
+policy:
+  allow_implicit_invocation: true

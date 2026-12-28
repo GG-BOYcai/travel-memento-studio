@@ -1,0 +1,7 @@
+# 生成结果与参考素材（不入库）
+memento/
+raw/
+refs/
+*.log
+.DS_Store
+Thumbs.db
